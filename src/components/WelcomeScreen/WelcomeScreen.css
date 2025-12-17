@@ -1,0 +1,45 @@
+.welcome-screen {
+  flex: 1;
+  background-color: #DAE5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.welcome-content {
+  text-align: center;
+  max-width: 600px;
+}
+
+.welcome-image {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+.welcome-content h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.welcome-content p {
+  font-size: 18px;
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.encryption-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #000000;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
